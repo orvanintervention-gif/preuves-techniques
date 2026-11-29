@@ -1,0 +1,48 @@
+# Preuves techniques : Martha, ORVAN et le site ÉMET
+
+**Sasha Bellalou** : architecte de systèmes logiciels pilotés par des agents IA, fondateur d'[ÉMET Analytics](https://emet-analytics.com).
+
+Le code de Martha et celui d'ORVAN sont **privés**. Ce dépôt ne contient aucun code. Il rassemble les **preuves vérifiables sans le code** :
+- des notes de sécurité publiques, que **vous pouvez relancer vous-même** en un clic ;
+- l'architecture et les protections de chaque produit ;
+- des mesures internes datées, que je relance devant vous en partage d'écran si vous le demandez.
+
+## 1. Vérifiez vous-même (un clic par ligne)
+
+| Site | securityheaders.com | Mozilla HTTP Observatory | SSL Labs |
+|---|---|---|---|
+| **Site ÉMET** · [emet-analytics.com](https://emet-analytics.com) | [relancer](https://securityheaders.com/?q=https%3A%2F%2Femet-analytics.com&followRedirects=on) | [relancer](https://developer.mozilla.org/en-US/observatory/analyze?host=emet-analytics.com) | [relancer](https://www.ssllabs.com/ssltest/analyze.html?d=emet-analytics.com) |
+| **ORVAN** · [orvan-intervention.fr](https://orvan-intervention.fr) | [relancer](https://securityheaders.com/?q=https%3A%2F%2Forvan-intervention.fr&followRedirects=on) | [relancer](https://developer.mozilla.org/en-US/observatory/analyze?host=orvan-intervention.fr) | [relancer](https://www.ssllabs.com/ssltest/analyze.html?d=orvan-intervention.fr) |
+| **Martha** · [martha.emet-analytics.com](https://martha.emet-analytics.com) | [relancer](https://securityheaders.com/?q=https%3A%2F%2Fmartha.emet-analytics.com&followRedirects=on) | [relancer](https://developer.mozilla.org/en-US/observatory/analyze?host=martha.emet-analytics.com) | [relancer](https://www.ssllabs.com/ssltest/analyze.html?d=martha.emet-analytics.com) |
+
+**Les notes relevées le 29/11/2026 :**
+
+| Site | securityheaders | Observatory | SSL Labs |
+|---|---|---|---|
+| Site ÉMET | **A+** | **A+** (115/100) | **A+** |
+| ORVAN | A | B (75/100) | **A+** |
+| Martha | A | B+ (80/100) | A |
+
+Je publie les notes telles qu'elles sont, y compris celles qui ne sont pas encore au maximum. Ce qui reste à faire est expliqué dans [HISTORIQUE_DES_NOTES.md](HISTORIQUE_DES_NOTES.md). Si votre mesure donne un résultat différent du mien, c'est la vôtre qui compte : elle est plus récente.
+
+## 2. Les trois produits en bref
+
+| | Martha | ORVAN | Site ÉMET |
+|---|---|---|---|
+| **Ce que c'est** | une application de gestion d'entreprise pilotée par agents IA : devis, factures, stocks, RH, conformité | une plateforme d'interventions en ligne : prix calculé, commande guidée, paiement protégé, factures | le site du studio et son Lab de démonstrations, à essayer sans inscription |
+| **Lignes d'application** | 104 259 (TypeScript) | 43 451 (Laravel) | 26 804 (Laravel) |
+| **Tests** | 3 650 réussis, 0 échec (28/11/2026) | 1 180 réussis (28/11/2026) | 214 méthodes de test écrites |
+| **Usage réel** | en production depuis le 28/11/2026 | en ligne depuis le 08/10/2026 ; une vingtaine de vrais clients, venus sans publicité payante | en ligne |
+
+Tout le détail (méthode, schémas d'architecture, protections, façon de compter) se trouve dans [DOSSIER_TECHNIQUE.md](DOSSIER_TECHNIQUE.md).
+
+## 3. Ce qui ne se vérifie pas de l'extérieur, et comment je le prouve
+Le nombre de lignes et de tests ne se vérifie pas sans le code, qui reste privé. Je propose donc une **vérification en direct** : en partage d'écran, je relance devant vous les mêmes commandes (`git grep -c ''`, `npm test` ou `php artisan test`, `npm audit`, `composer audit`) sur le code de la version en ligne. Vous voyez le résultat s'afficher, sans que le code vous soit remis.
+
+## 4. La méthode
+Je conçois l'architecture et je fixe les règles. Des agents IA écrivent le code. Un agent différent relit chaque lot. Rien ne part en ligne sans tests, sans cette 2<sup>e</sup> lecture et sans retour arrière prêt. Le détail est dans la partie 2 du [dossier technique](DOSSIER_TECHNIQUE.md).
+
+## Contact
+Sasha Bellalou · contact@emet-analytics.com · [emet-analytics.com](https://emet-analytics.com)
+
+*Texte publié sous licence [CC BY 4.0](LICENSE). Les marques Martha, ORVAN et ÉMET, ainsi que leur code, ne sont pas couverts par cette licence.*
