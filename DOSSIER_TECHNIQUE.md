@@ -12,7 +12,7 @@
 | **Ce que c'est** | une application de gestion d'entreprise pilotée par agents IA | une plateforme de services en ligne | le site du studio et son Lab de démonstrations |
 | **En ligne** | https://martha.emet-analytics.com | https://orvan-intervention.fr | https://emet-analytics.com |
 | **Code de l'application** | 104 259 lignes de TypeScript (noyau et serveur) | 43 451 lignes (application Laravel) | 26 804 lignes (application Laravel) |
-| **Tests** | 3 650 tests réussis, 0 échec, au bilan du 28/11 | 1 180 tests réussis au bilan du 28/11 | 214 méthodes de test écrites |
+| **Tests** | 3 650 tests réussis, 0 échec, au bilan du 28/11 | 1 194 tests réussis, 0 échec, au bilan du 29/11 | 214 méthodes de test écrites |
 | **Historique** | 1 529 commits | 262 commits | 88 commits |
 
 ## 2. La méthode
@@ -108,7 +108,7 @@ flowchart TB
 |---|---|---|---|
 | Lignes d'application | 104 259 (317 fichiers TypeScript) | 43 451 | 26 804 |
 | Lignes de tests | 90 497 (722 fichiers) | 27 120 (172 fichiers) | 5 080 (31 fichiers) |
-| Dernier bilan de la suite complète | 3 650 réussis, 0 échec (28/11) | 1 180 réussis (28/11) | non publié pour l'instant |
+| Dernier bilan de la suite complète | 3 650 réussis, 0 échec (28/11) | 1 194 réussis, 0 échec (29/11) | non publié pour l'instant |
 | Modules | 200 dans le noyau, 92 dans l'interface | 17 domaines, 82 modèles | — |
 | Décisions d'architecture écrites | 132 | — | — |
 | Commits | 1 529 | 262 | 88 |
