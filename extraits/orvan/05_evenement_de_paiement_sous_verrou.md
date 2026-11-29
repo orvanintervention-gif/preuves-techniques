@@ -5,6 +5,7 @@
 - **Ce que ça montre :** quand la banque annonce « paiement réussi » pendant que l'application enregistre encore ce même prélèvement, le traitement attend la fin de l'enregistrement, relit l'état et n'écrit rien en double ; le test lance deux vrais processus sur une vraie base pour le prouver.
 - **Exécution :** le traitement de l'événement tourne dans une transaction de base de données (non montrée ici). Le verrou `lockForUpdate` tient donc jusqu'à la fin. La signature Stripe est vérifiée avant, et les événements rejoués sont écartés grâce à leur identifiant.
 - **En ligne :** la correction est en production depuis le 29/11/2026. Les commentaires ont reçu leurs accents pour cette publication.
+- **Depuis :** le même jour (commit `f0c78af`), le rattrapage utilise des clés anti-doublon fixes, tirées du paiement, au lieu de clés aléatoires. Les événements « carte autorisée » et « remboursement » prennent le même verrou.
 - **Pourquoi ce n'est pas la recette :** c'est de la tenue des comptes face aux accès simultanés ; aucun montant, aucune règle de prix et aucune logique de mission n'y apparaît.
 
 ## Code
