@@ -2,7 +2,7 @@
 
 **Sasha Bellalou** : architecte de systèmes logiciels pilotés par des agents IA, fondateur d'[ÉMET Analytics](https://emet-analytics.com).
 
-Le code de Martha et celui d'ORVAN sont **privés**. Ce dépôt ne contient aucun code. Il rassemble les **preuves vérifiables sans le code** :
+Le code de Martha et celui d'ORVAN sont **privés**. Ce dépôt n'en contient que quelques extraits choisis (voir la partie 5). Il rassemble les **preuves vérifiables** :
 - des notes de sécurité publiques, que **vous pouvez relancer vous-même** en un clic ;
 - l'architecture et les protections de chaque produit ;
 - des mesures internes datées, que je relance devant vous en partage d'écran si vous le demandez.
@@ -42,7 +42,10 @@ Le nombre de lignes et de tests ne se vérifie pas sans le code, qui reste priv�
 ## 4. La méthode
 Je conçois l'architecture et je fixe les règles. Des agents IA écrivent le code. Un agent différent relit chaque lot. Rien ne part en ligne sans tests, sans cette 2<sup>e</sup> lecture et sans retour arrière prêt. Le détail est dans la partie 2 du [dossier technique](DOSSIER_TECHNIQUE.md).
 
+## 5. Du vrai code, avec ses tests
+Quelques extraits réels d'ORVAN et du site ÉMET, choisis pour montrer la qualité : le paiement qui ne prélève jamais deux fois, le registre financier qui ne s'efface pas, le refus de débiter quand le prix est incertain, une validation stricte des données. → **[Voir les extraits](extraits/README.md)**
+
 ## Contact
 Sasha Bellalou · contact@emet-analytics.com · [emet-analytics.com](https://emet-analytics.com)
 
-*Texte publié sous licence [CC BY 4.0](LICENSE). Les marques Martha, ORVAN et ÉMET, ainsi que leur code, ne sont pas couverts par cette licence.*
+*Les textes sont publiés sous licence [CC BY 4.0](LICENSE). Les extraits de code du dossier `extraits/` sont sous « tous droits réservés » ([voir leur licence](extraits/LICENSE)). Les marques Martha, ORVAN et ÉMET ne sont couvertes par aucune de ces licences.*
