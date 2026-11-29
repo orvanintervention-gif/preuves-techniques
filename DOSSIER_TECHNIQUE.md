@@ -139,7 +139,7 @@ Ce tableau sera mis à jour, avec la date, à chaque nouvelle mesure.
 
 ## 7. Ce que ce dossier ne dit pas
 - Martha n'est **pas finie**. Elle est en production et en développement actif ; plusieurs connecteurs sont encore en bac à sable ou en lecture seule.
-- ORVAN est d'abord une **preuve technique**. Il a servi une vingtaine de vrais clients, venus sans publicité payante ; aucun chiffre d'affaires n'est publié.
+- ORVAN est d'abord une **preuve technique**. Aucun chiffre d'affaires n'est publié.
 - **Le test de charge n'a pas encore de résultat publiable.** Un premier essai a été mené le 29/11 sur une copie locale d'ORVAN et du site ÉMET, sur un PC portable déjà occupé par d'autres travaux. L'essai n'est pas concluant : la machine de test a atteint sa limite avant qu'on puisse mesurer celle des sites. La mesure sérieuse se fera sur un serveur de test semblable à la production, avec le générateur de charge sur une autre machine. Martha n'a pas été testée (il faut Docker).
 
 - Les notes extérieures mesurent la configuration visible du site. Ce n'est pas un audit de sécurité complet.
