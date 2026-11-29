@@ -10,9 +10,10 @@ Ce dossier montre **du vrai code**, tiré des applications en ligne, avec **ses 
 | [Un seul point de passage pour chaque action](orvan/04_un_seul_point_de_passage_pour_chaque_action.md) | ORVAN | Chaque action (paiement, mission, message) passe par la même porte : permission refusée par défaut, confirmation, clé anti-doublon, transaction. Une trace d'audit est écrite même en cas de refus. |
 | [Événement de paiement sous verrou](orvan/05_evenement_de_paiement_sous_verrou.md) | ORVAN | Quand la banque annonce « paiement réussi » pendant un prélèvement en cours, l'application attend, relit et n'écrit jamais en double. C'est prouvé par un test à deux processus réels. |
 | [Numéro de téléphone validé côté serveur](emet/01_numero_de_telephone_valide_cote_serveur.md) | Site ÉMET | Une fonction pure, documentée, avec 21 cas de test (10 acceptés, 11 refusés). |
+| [Politique de contenu stricte avec jeton](emet/02_politique_de_contenu_stricte_avec_jeton.md) | Site ÉMET | Chaque script porte un jeton à usage unique, avec `'strict-dynamic'`. Les tests refusent tout script sans jeton. La note Observatory est A+ (115/100). |
 
 **Les règles suivies pour chaque extrait :**
-- le code est celui qui tourne en ligne. Seuls quelques éléments sont masqués (un réglage interne, un numéro de téléphone), et c'est signalé dans chaque fichier ;
+- le code est celui qui tourne en ligne. Seuls quelques éléments sont masqués (un réglage interne, un numéro de téléphone, une adresse d'administration), et c'est signalé dans chaque fichier ;
 - chaque extrait a été relu par un contrôleur indépendant avant publication : aucun secret, aucune faille ouverte ;
 - le calcul des prix, la mise en relation et l'intelligence artificielle d'ORVAN ne sont pas montrés ;
 - le code de Martha reste privé.
