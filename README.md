@@ -29,7 +29,7 @@ Je publie les notes telles qu'elles sont, y compris celles qui ne sont pas encor
 
 | | Martha | ORVAN | Site ÉMET |
 |---|---|---|---|
-| **Ce que c'est** | une application de gestion d'entreprise pilotée par agents IA : devis, factures, stocks, RH, conformité | une plateforme d'interventions en ligne : prix calculé, commande guidée, paiement protégé, factures | le site du studio et son Lab de démonstrations, à essayer sans inscription |
+| **Ce que c'est** | une application de gestion d'entreprise pilotée par agents IA : devis, factures, stocks, RH, conformité | une plateforme d'interventions en ligne : prix calculé, commande guidée, paiement protégé, factures | le site du studio, avec les chiffres vérifiables d'ORVAN |
 | **Lignes d'application** | 104 259 (TypeScript) | 43 451 (Laravel) | 26 804 (Laravel) |
 | **Tests** | 3 650 réussis, 0 échec (28/11/2026) | 1 198 réussis, 0 échec (29/11/2026) | 214 méthodes de test écrites |
 | **Usage réel** | en production depuis le 28/11/2026 | en ligne depuis le 08/10/2026, en usage réel | en ligne |

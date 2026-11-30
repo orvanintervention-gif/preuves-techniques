@@ -3,7 +3,7 @@
 - **Produit :** site ÉMET Analytics (Laravel 13, PHP 8).
 - **Fichiers d'origine :** `SecurityHeaders.php` (commit `e84eb3d`, 29/11/2026) et `SecurityHeadersTest.php`, extrait (commit `e637392`, 29/11/2026).
 - **Ce que ça montre :** chaque script du site porte un jeton à usage unique, et la politique utilise `'strict-dynamic'`. Les navigateurs récents n'exécutent donc que nos scripts et ceux qu'ils ajoutent eux-mêmes (la mesure d'audience, après accord) : aucune liste d'adresses ne peut servir de contournement. La liste de secours, pour les navigateurs anciens, ne contient que les services réellement configurés. Les tests le vérifient : ils refusent tout script sans jeton et tout gestionnaire d'événement écrit dans le HTML. Les styles gardent `'unsafe-inline'`, un compromis courant, visible dans l'en-tête public.
-- **Pourquoi ce n'est pas la recette :** ce sont des bonnes pratiques publiques (CSP stricte recommandée par Google et l'OWASP). Ces en-têtes sont de toute façon lisibles par n'importe quel visiteur. Rien ici ne touche au métier, au Lab ni aux démonstrations.
+- **Pourquoi ce n'est pas la recette :** ce sont des bonnes pratiques publiques (CSP stricte recommandée par Google et l'OWASP). Ces en-têtes sont de toute façon lisibles par n'importe quel visiteur. Rien ici ne touche au métier.
 
 **Ce qui n'est pas montré :**
 - `X-Frame-Options: SAMEORIGIN` est posé par un autre middleware, qui n'est pas montré ici.

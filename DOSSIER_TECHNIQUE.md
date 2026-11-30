@@ -9,7 +9,7 @@
 ## 1. En bref
 | | Martha | ORVAN | Site ÉMET |
 |---|---|---|---|
-| **Ce que c'est** | une application de gestion d'entreprise pilotée par agents IA | une plateforme de services en ligne | le site du studio et son Lab de démonstrations |
+| **Ce que c'est** | une application de gestion d'entreprise pilotée par agents IA | une plateforme de services en ligne | le site du studio |
 | **En ligne** | https://martha.emet-analytics.com | https://orvan-intervention.fr | https://emet-analytics.com |
 | **Code de l'application** | 104 259 lignes de TypeScript (noyau et serveur) | 43 451 lignes (application Laravel) | 26 804 lignes (application Laravel) |
 | **Tests** | 3 650 tests réussis, 0 échec, au bilan du 28/11 | 1 198 tests réussis, 0 échec, au bilan du 29/11 | 214 méthodes de test écrites |
@@ -83,8 +83,7 @@ flowchart TB
     U[Visiteur] -->|HTTPS| W[Hébergement séparé<br/>propre au site]
     W --> L[Application Laravel]
     L --> DB[(Base propre au site<br/>aucune donnée partagée avec Martha ni ORVAN)]
-    L --> LAB[Le Lab<br/>démos sans inscription,<br/>données fictives]
-    LAB --> DG[Diagnostic en 3 minutes<br/>calculé dans le navigateur,<br/>rien n'est envoyé]
+    L --> DG[Diagnostic en 3 minutes<br/>calculé dans le navigateur,<br/>rien n'est envoyé]
     L --> AS[Assistant ÉMET]
     L --> FO[Formulaires de demande<br/>sans paiement en ligne]
 ```
