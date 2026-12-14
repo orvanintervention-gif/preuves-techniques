@@ -11,9 +11,9 @@
 |---|---|---|---|
 | **Ce que c'est** | une application de gestion d'entreprise pilotée par agents IA | une plateforme de services en ligne | le site du studio |
 | **En ligne** | https://martha.emet-analytics.com | https://orvan-intervention.fr | https://emet-analytics.com |
-| **Code de l'application** | environ 133 000 lignes de TypeScript pour le moteur ; environ 299 000 avec l'interface et les tests (comptage du 13/12/2026) | 43 451 lignes (application Laravel) | 26 804 lignes (application Laravel) |
-| **Tests** | 4 056 tests automatiques, 0 échec, au bilan du 13/12/2026 | 1 198 tests réussis, 0 échec, au bilan du 29/11 | 214 méthodes de test écrites |
-| **Historique** | 1 529 commits | 262 commits | 88 commits |
+| **Code de l'application** | environ 133 000 lignes de TypeScript pour le moteur ; environ 299 000 avec l'interface et les tests (comptage du 13/12/2026) | environ 41 500 lignes (application Laravel, comptage du 14/12/2026) | 26 804 lignes (application Laravel) |
+| **Tests** | 4 056 tests automatiques, 0 échec, au bilan du 13/12/2026 | 1 056 tests automatiques : 1 055 réussis, 1 ignoré, 0 échec, au bilan du 14/12/2026 | 214 méthodes de test écrites |
+| **Historique** | 1 818 commits depuis le 19/08/2026 | 202 commits (dépôt Laravel) | 88 commits |
 
 ## 2. La méthode
 Sasha conçoit l'architecture et fixe les règles. Des agents IA écrivent le code. Rien ne part en ligne sans contrôle.
@@ -67,8 +67,8 @@ flowchart TB
 ```mermaid
 flowchart TB
     U[Client ou intervenant] -->|HTTPS| CF[Réseau de diffusion<br/>protection en façade]
-    CF --> L[Application Laravel<br/>17 domaines métier]
-    L --> DB[(Base de données<br/>82 modèles)]
+    CF --> L[Application Laravel<br/>domaines métier séparés]
+    L --> DB[(Base de données<br/>83 modèles)]
     L --> F[Domaine Finance<br/>empreinte, capture plafonnée,<br/>registre qui ne s'efface pas]
     L --> AI[Assistant IA<br/>garde-fou : aucun débit<br/>si le prix est incertain]
     L --> D[Calcul des distances<br/>données IGN]
@@ -105,12 +105,12 @@ flowchart TB
 
 | Mesure | Martha | ORVAN | Site ÉMET |
 |---|---|---|---|
-| Lignes d'application | environ 133 000 (410 fichiers TypeScript du moteur) ; environ 299 000 avec l'interface et les tests | 43 451 | 26 804 |
-| Lignes de tests | 90 497 (722 fichiers) | 27 120 (172 fichiers) | 5 080 (31 fichiers) |
-| Dernier bilan de la suite complète | 4 028 réussis sur 4 056, 28 ignorés, 0 échec (13/12) | 1 198 réussis, 0 échec (29/11) | non publié pour l'instant |
-| Modules | 491 routes, 418 gestes d'interface | 17 domaines, 82 modèles | — |
+| Lignes d'application | environ 133 000 (410 fichiers TypeScript du moteur) ; environ 299 000 avec l'interface et les tests | environ 41 500 | 26 804 |
+| Lignes de tests | environ 107 000 (825 fichiers) | environ 24 000 (159 fichiers) | 5 080 (31 fichiers) |
+| Dernier bilan de la suite complète | 4 028 réussis sur 4 056, 28 ignorés, 0 échec (13/12) | 1 055 réussis sur 1 056, 1 ignoré, 0 échec (14/12) | non publié pour l'instant |
+| Modules | 491 routes, 418 gestes d'interface | 83 modèles de données | — |
 | Décisions d'architecture écrites | 132 | — | — |
-| Commits | 1 529 | 262 | 88 |
+| Commits | 1 818 (depuis le 19/08/2026) | 202 (dépôt Laravel) | 88 |
 | Audit des dépendances de production | 0 alerte (npm) | 0 alerte (Composer et npm, 29/11, après mise à jour) | 0 critique, 0 élevée (Composer, 29/11) |
 
 **Comment le revérifier :** le code est privé, mais la mesure est vérifiable. En partage d'écran, Sasha relance devant vous les mêmes commandes (`git grep -c ''`, `npm test` ou `php artisan test`, `npm audit`, `composer audit`) sur le code de la version en ligne.
