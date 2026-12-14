@@ -43,6 +43,8 @@ Le nombre de lignes et de tests ne se vérifie pas sans le code, qui reste priv�
 Je conçois l'architecture et je fixe les règles. Des agents IA écrivent le code. Un agent différent relit chaque lot. Rien ne part en ligne sans tests, sans cette 2<sup>e</sup> lecture et sans retour arrière prêt. Le détail est dans la partie 2 du [dossier technique](DOSSIER_TECHNIQUE.md).
 
 ## 5. Du vrai code, avec ses tests
+
+**Nouveau (14/12/2026) : le code complet du site ÉMET est public** : https://github.com/orvanintervention-gif/emet-analytics-public (Laravel 13, PHP 8.3, 337 tests automatiques, 0 échec).
 Quelques extraits réels d'ORVAN et du site ÉMET, choisis pour montrer la qualité : le paiement qui ne prélève jamais deux fois, le registre financier qui ne s'efface pas, le refus de débiter quand le prix est incertain, une validation stricte des données. → **[Voir les extraits](extraits/README.md)**
 
 ## Contact
