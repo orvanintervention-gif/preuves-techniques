@@ -11,8 +11,8 @@
 |---|---|---|---|
 | **Ce que c'est** | une application de gestion d'entreprise pilotée par agents IA | une plateforme de services en ligne | le site du studio |
 | **En ligne** | https://martha.emet-analytics.com | https://orvan-intervention.fr | https://emet-analytics.com |
-| **Code de l'application** | 104 259 lignes de TypeScript (noyau et serveur) | 43 451 lignes (application Laravel) | 26 804 lignes (application Laravel) |
-| **Tests** | 3 650 tests réussis, 0 échec, au bilan du 28/11 | 1 198 tests réussis, 0 échec, au bilan du 29/11 | 214 méthodes de test écrites |
+| **Code de l'application** | environ 133 000 lignes de TypeScript pour le moteur ; environ 299 000 avec l'interface et les tests (comptage du 13/12/2026) | 43 451 lignes (application Laravel) | 26 804 lignes (application Laravel) |
+| **Tests** | 4 056 tests automatiques, 0 échec, au bilan du 13/12/2026 | 1 198 tests réussis, 0 échec, au bilan du 29/11 | 214 méthodes de test écrites |
 | **Historique** | 1 529 commits | 262 commits | 88 commits |
 
 ## 2. La méthode
@@ -59,8 +59,8 @@ flowchart TB
     A --> N[Navigateur piloté<br/>isolé, sortie filtrée]
     A --> O[File de sortie fiable<br/>envois garantis, reprise après panne]
 ```
-- **Le noyau :** 200 modules, par exemple les devis, les factures, les stocks, la fabrication, la préparation de la paie et de la comptabilité, la conformité, le registre d'agents, la mémoire, la politique de risque et les preuves.
-- **L'interface :** 92 modules.
+- **Le noyau :** par exemple les devis, les factures, les stocks, la fabrication, la préparation de la paie et de la comptabilité, la conformité, le registre d'agents, la mémoire, la politique de risque et les preuves.
+- **L'interface :** 491 routes et 418 gestes d'interface recensés et contrôlés par un test d'inventaire (13/12/2026).
 - **Les agents :** chaque agent a une identité, une liste d'outils autorisés et un budget. La paire exécutant et contrôleur (« Pulsar ») ne montre que la réponse relue.
 
 ### 3.2 ORVAN
@@ -105,10 +105,10 @@ flowchart TB
 
 | Mesure | Martha | ORVAN | Site ÉMET |
 |---|---|---|---|
-| Lignes d'application | 104 259 (317 fichiers TypeScript) | 43 451 | 26 804 |
+| Lignes d'application | environ 133 000 (410 fichiers TypeScript du moteur) ; environ 299 000 avec l'interface et les tests | 43 451 | 26 804 |
 | Lignes de tests | 90 497 (722 fichiers) | 27 120 (172 fichiers) | 5 080 (31 fichiers) |
-| Dernier bilan de la suite complète | 3 650 réussis, 0 échec (28/11) | 1 198 réussis, 0 échec (29/11) | non publié pour l'instant |
-| Modules | 200 dans le noyau, 92 dans l'interface | 17 domaines, 82 modèles | — |
+| Dernier bilan de la suite complète | 4 028 réussis sur 4 056, 28 ignorés, 0 échec (13/12) | 1 198 réussis, 0 échec (29/11) | non publié pour l'instant |
+| Modules | 491 routes, 418 gestes d'interface | 17 domaines, 82 modèles | — |
 | Décisions d'architecture écrites | 132 | — | — |
 | Commits | 1 529 | 262 | 88 |
 | Audit des dépendances de production | 0 alerte (npm) | 0 alerte (Composer et npm, 29/11, après mise à jour) | 0 critique, 0 élevée (Composer, 29/11) |
